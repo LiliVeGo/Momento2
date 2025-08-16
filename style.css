@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+@font-face {
+    font-family: concert;
+    src: url(font/ConcertOne-Regular.ttf);
+}
+
+
+
+html{
+    background-color: #cacaca;
+    font-family: concert;
+    width: 100%;
+}
+
+body{
+    margin-left: 60px;
+    margin-right: 60px;
+    background-color: rgb(248, 199, 248);
+}
+
+header{
+    background-color: gray;
+    width: 100%;
+    min-height: 15vh;
+    margin-bottom: 5px;
+}
+
+nav{
+    background-color: gray;
+    width: 100%;
+    min-height: 10vh;
+    margin-bottom: 5px;
+}
+
+.dos{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+.dos .left{
+    flex-basis: 40%;
+    min-height: 55vh ;
+    background-color: gray;
+}
+
+.dos .right{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 59%;
+}
+
+.dos .right .caja{
+    background-color: gray;
+    width: 100%;
+    min-height: 20vh;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+footer .left_f{
+    flex-basis: 69%;
+    background-color: gray;
+}
+
+footer .right_f{
+    flex-basis: 30%;
+    background-color: gray;
+}
+
+footer .right_f img{
+    width: 40px;
+}
+
+
